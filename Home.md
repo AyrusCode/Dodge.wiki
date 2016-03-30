@@ -38,7 +38,8 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
 -Sprint backlog  
 
 
-### Sprint Backlog:   
+# Sprint Backlog:   
+**Game**  
 1. Add keyboard movement for the player  
 2. Add enemies to dodge  
 3. Add line-shaped enemies to dodge  
@@ -46,24 +47,31 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
 5. Add other power-ups (speed up, speed down, reverse direction)  
 6. Add music  
 7. Add sound effects  
-8. Add collision detection  
-9. Add grid lines and shadows     
-10. Create Themes:
+8. Add collision detection     
+9. Add multiplayer  
+10. Add a dynamic background  
+**Graphics**  
+11. Create Themes:  
  - South Park
  - Baseball
  - Star Wars
  - Nintendo
-11. Add a menu screen.      
-12. Add an endgame screen  
-13. Make a website to host the game
-14. Add a theme selector to the website 
+12. Add grid lines  
+13. Add shadows  
+**Website**
+14. Add a menu screen      
+15. Add an endgame screen  
+16. Make a website to host the game  
+17. Add a theme selector to the website  
   
+# Scrums
 :8ball: denotes the Scrum Master for the day
 ### Agile Scrum 1:  
 We had our Daily Standup Meeting and Assigned tasks from Product Backlog:  
-           Zack: Working out and Working on writing program in Javascript  
+           Zack: Start working on the game, and all of the associated stories
            Surya: Creating Ideas for things to add to game, creating Wiki :8ball:   
            Michael: Creating Website, Using HTML for Web  
+
 What was "Burned Down":  
 -Recreate Zack's game in JavaScript. :+1:     
 -Add sound. :+1:     
