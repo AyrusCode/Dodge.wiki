@@ -38,21 +38,25 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
 -Sprint backlog  
 
 
-### Sprint Backlog:  
-1. Recreate Zack's game in JavaScript.   
-2. Add sound.  
-3. Add collision detection.  
-4. Add grid lines through draw function     
-  Create Themes:     
-5. - Kirby   
-6. - Bad Actor   
-7. - Star Wars   
-8. - Mario   
-9. - Jays    
-10. Menu screen.      
-11. Endgame screen      
-12. Add images when theme is chosen  
-13. Make HTML page  
+### Sprint Backlog:   
+1. Add keyboard movement for the player  
+2. Add enemies to dodge  
+3. Add line-shaped enemies to dodge  
+4. Add coins to give extra points  
+5. Add other power-ups (speed up, speed down, reverse direction)  
+6. Add music  
+7. Add sound effects  
+8. Add collision detection  
+9. Add grid lines and shadows     
+10. Create Themes:
+ - South Park
+ - Baseball
+ - Star Wars
+ - Nintendo
+11. Add a menu screen.      
+12. Add an endgame screen  
+13. Make a website to host the game
+14. Add a theme selector to the website 
   
 :8ball: denotes the Scrum Master for the day
 ### Agile Scrum 1:  
