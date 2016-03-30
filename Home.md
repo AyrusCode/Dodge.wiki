@@ -57,6 +57,7 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
  - Baseball  
  - Star Wars  
  - Nintendo  
+
 12. Add grid lines  
 13. Add shadows          
 
