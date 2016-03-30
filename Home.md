@@ -25,6 +25,7 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
 
 **Wiki:** An editable internet site where details of stories and tracking information may be recorded during development. You are currently reading our Wiki!  
 
+## Essential for Success
 **Four ceremonies:**  
 -Daily Standup Meeting  
 -Sprint Planning Meeting  
@@ -37,8 +38,22 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
 -Sprint backlog  
 
 
-### Sprint Backlog:
-
+### Sprint Backlog:  
+1. Recreate Zack's game in JavaScript.   
+2. Add sound.  
+3. Add collision detection.  
+4. Add grid lines through draw function     
+  Create Themes:     
+5. - Kirby   
+6. - Bad Actor   
+7. - Star Wars   
+8. - Mario   
+9. - Jays    
+10. Menu screen.      
+11. Endgame screen      
+12. Add images when theme is chosen  
+13. Make HTML page  
+  
 ### Agile Scrum 1:
 
 ### Agile Scrum 2:
