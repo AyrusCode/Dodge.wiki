@@ -5,7 +5,7 @@
 - Surya Pandiaraju : Idea Generator, Wiki Manager   
 - Michael McGovern : Website Designer/Master   
 
-### Key Terminology:
+## Key Terminology:
 **Agile (SDLC):** The development of software using Agile development practices and Agile project management. Features of Agile software development include a heavy emphasis on collaboration, responsiveness to change, and the reduction of waste throughout the development cycle, all through the use of iterative programming. Agile software development (ASD) focuses on keeping code simple, testing often, and delivering functional bits of the application as soon as they’re ready, making it superior to several other SDLC models.  
 
 **Backlog:** A collection of stories and tasks the Sprint team will work on at some point in the future.  
