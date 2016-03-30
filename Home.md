@@ -1,9 +1,9 @@
-# This is the Dodge Wiki!
+# **This is the Dodge Wiki!**
 
-## Contributors:
--Zack Nathan - Game Developer/Master   
--Surya Pandiaraju - Idea Generator, Wiki Manager   
--Michael McGovern - Website Designer/Master   
+## Meet the Team!
+- Zack Nathan : Game Developer/Master   
+- Surya Pandiaraju : Idea Generator, Wiki Manager   
+- Michael McGovern : Website Designer/Master   
 
 ### Key Terminology:
 **Agile (SDLC):** The development of software using Agile development practices and Agile project management. Features of Agile software development include a heavy emphasis on collaboration, responsiveness to change, and the reduction of waste throughout the development cycle, all through the use of iterative programming. Agile software development (ASD) focuses on keeping code simple, testing often, and delivering functional bits of the application as soon as they’re ready, making it superior to several other SDLC models.  
@@ -54,7 +54,19 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
 12. Add images when theme is chosen  
 13. Make HTML page  
   
-### Agile Scrum 1:
+:8ball: denotes the Scrum Master for the day
+### Agile Scrum 1:  
+We had our Daily Standup Meeting and Assigned tasks from Product Backlog:  
+           Zack: Working out and Working on writing program in Javascript  
+           Surya: Creating Ideas for things to add to game, creating Wiki :8ball:   
+           Michael: Creating Website, Using HTML for Web  
+What was "Burned Down":  
+-Recreate Zack's game in JavaScript. :+1:     
+-Add sound. :+1:     
+-Add collision detection. :+1:    
+**Our Burn Count ** = 3
+
+###
 
 ### Agile Scrum 2:
 
