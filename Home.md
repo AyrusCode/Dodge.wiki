@@ -52,12 +52,7 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
 10. Add a dynamic background     
  
 **Graphics**  
-11. Create Themes:  
- - South Park  
- - Baseball  
- - Star Wars  
- - Nintendo  
-
+11. Create Themes (Baseball, Nintendo, Star Wars, South Park)
 12. Add grid lines  
 13. Add shadows          
 
