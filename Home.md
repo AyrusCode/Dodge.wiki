@@ -38,7 +38,7 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
 -Sprint backlog  
 
 
-# Sprint Backlog:   
+# Sprint Backlog:     
 **Game**  
 1. Add keyboard movement for the player  
 2. Add enemies to dodge  
@@ -49,16 +49,18 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
 7. Add sound effects  
 8. Add collision detection     
 9. Add multiplayer  
-10. Add a dynamic background  
+10. Add a dynamic background     
+ 
 **Graphics**  
 11. Create Themes:  
- - South Park
- - Baseball
- - Star Wars
- - Nintendo
+ - South Park  
+ - Baseball  
+ - Star Wars  
+ - Nintendo  
 12. Add grid lines  
-13. Add shadows  
-**Website**
+13. Add shadows          
+
+**Website**  
 14. Add a menu screen      
 15. Add an endgame screen  
 16. Make a website to host the game  
