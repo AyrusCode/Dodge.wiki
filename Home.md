@@ -36,8 +36,3 @@ A publicly displayed chart that depicts the total task hours remaining per day. 
 -Burndown charts  
 -Product backlog  
 -Sprint backlog  
-
-
-
-
-### Burndown Chart:
