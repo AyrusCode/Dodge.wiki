@@ -20,4 +20,6 @@
 15. Add an endgame screen  
 16. Make a website to host the game  
 17. Add a theme selector to the website  
+
+**17 Total**
   
