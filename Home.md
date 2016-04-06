@@ -2,7 +2,7 @@
 
 ## Meet the Team!
 - Zack Nathan : Game Developer/Master   
-- Surya Pandiaraju : Idea Generator, Wiki Manager   
+- Surya Pandiaraju : Idea Generator, Wiki Master    
 - Michael McGovern : Website Designer/Master   
 
 ## Key Terminology:
