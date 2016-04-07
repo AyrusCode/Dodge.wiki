@@ -6,10 +6,9 @@ We had our Daily Standup Meeting and Assigned tasks from Product Backlog:
            Michael: Creating Website, Using HTML for Web  
 
 What was "Burned Down":  
--Recreate Zack's game in JavaScript. :+1:   
 -Made website  :+1:    
 -Add collision detection. :+1:   
--Created images :+1:        
+-Started working on themes :+1:        
 -Keyboard Movement for player :+1:      
 -Added Enemies for player to dodge :+1:    
 -Added Line Shaped Enemies for player to dodge :+1:        
@@ -38,6 +37,6 @@ Absent: Surya Pandiaraju
          Zack: Fixed nasty glitch pertaining to purple power-up boost    
          Michael: Added all 4 themes to the website :8ball:    
 -Added Coins :+1:      
--Add music :+1:      
--Add sound. :+1:  
+-Add music :+1:  
+-Fixed various bugs with the game and website :+1: 
 **Our Burn Count** = 16              
