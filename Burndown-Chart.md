@@ -1,1 +1,1 @@
- Insert Burndown Chart Here
+ ![Burndown Chart](http://i.imgur.com/xwE3MdT.png)
