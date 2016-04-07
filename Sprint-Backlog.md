@@ -26,7 +26,7 @@
 -Add an endgame screen  
 -Make a website to host the game  
 -Add a theme selector to the website  
--Add bootstrap to the website
+-Add bootstrap to the website  
 -Link the theme selector to the game (incomplete)
 
 **25 Total (4 incomplete)**
