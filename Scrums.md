@@ -10,7 +10,8 @@ What was "Burned Down":
 -Added enemies for the player to dodge :+1:   
 -Added collision detection :+1:   
 -Created the Nintendo theme :+1:   
--Made a website to host the game :+1:           
+-Made a website to host the game :+1:  
+          
 **Our Burn Count** = 5        
 
 ### Agile Scrum 2 (includes work accomplished during the March break):    
