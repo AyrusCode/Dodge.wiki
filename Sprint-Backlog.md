@@ -1,25 +1,33 @@
  **Game**  
-1. Add keyboard movement for the player  
-2. Add enemies to dodge  
-3. Add line-shaped enemies to dodge  
-4. Add coins to give extra points  
-5. Add other power-ups (speed up, speed down, reverse direction)  
-6. Add music  
-7. Add sound effects  
-8. Add collision detection     
-9. Add multiplayer  
-10. Add a dynamic background     
+-Add keyboard movement for the player  
+-Add enemies to dodge  
+-Add line-shaped enemies to dodge  
+-Add coins to give extra points  
+-Add a score counter  
+-Add collision detection  
+-Add other power-ups (speed up, speed down, reverse direction)  
+-Add music  
+-Add sound effects (incomplete)  
+-Add multiplayer (incomplete)  
  
 **Graphics**  
-11. Create Themes (Baseball, Nintendo, Star Wars, South Park)  
-12. Add grid lines  
-13. Add shadows          
+-Create the baseball theme  
+-Create the South Park theme  
+-Create the Nintendo theme  
+-Create the Star Wars theme  
+-Create images for the website  
+-Add outlines around all of the circles in the game  
+-Add grid lines  
+-Add shadows    
+-Add a dynamic background (incomplete)  
 
 **Website**  
-14. Add a menu screen      
-15. Add an endgame screen  
-16. Make a website to host the game  
-17. Add a theme selector to the website  
+-Add a menu screen      
+-Add an endgame screen  
+-Make a website to host the game  
+-Add a theme selector to the website  
+-Add bootstrap to the website
+-Link the theme selector to the game (incomplete)
 
-**17 Total**
+**25 Total (4 incomplete)**
   
