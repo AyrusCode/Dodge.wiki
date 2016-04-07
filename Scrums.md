@@ -8,22 +8,22 @@ We had our Daily Standup Meeting and Assigned tasks from Product Backlog:
 What was "Burned Down":  
 -Added keyboard movement for the player :+1:   
 -Added enemies for the player to dodge :+1:   
+-Added score counter :+1:  
 -Added collision detection :+1:   
+-Added an end game screen :+1:  
 -Created the Nintendo theme :+1:   
 -Made a website to host the game :+1:  
           
-**Our Burn Count** = 5        
+**Our Burn Count** = 7        
 
-### Agile Scrum 2 (includes work accomplished during the March break):    
+### Agile Scrum 2:    
 We had our Daily Standup Meeting and Assigned tasks from Product Backlog:  
-           Zack: Add more features to the game, most importantly a score counter :8ball:     
+           Zack: Add more features to the game, most importantly coins :8ball:     
            Surya: Make more themes and start creating pictures for the website      
            Michael: Continue working on the website    
 -Added music :+1:   
 -Added coins :+1:   
--Added score counter :+1:  
 -Added South Park theme :+1:  
--Added an end game screen :+1:  
 -Added line shaped enemies :+1:  
     
 **Our Burn Count** = 11
