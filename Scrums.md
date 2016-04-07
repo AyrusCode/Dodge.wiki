@@ -1,42 +1,55 @@
 :8ball: denotes the Scrum Master for the day
 ### Agile Scrum 1:  
 We had our Daily Standup Meeting and Assigned tasks from Product Backlog:  
-           Zack: Start working on the game, and all of the associated stories   
+           Zack: Start working on the game, and all of the associated tasks   
            Surya: Creating Ideas for things to add to game, creating Wiki :8ball:        
            Michael: Creating Website, Using HTML for Web  
 
 What was "Burned Down":  
--Made website  :+1:    
--Add collision detection. :+1:   
--Started working on themes :+1:        
--Keyboard Movement for player :+1:      
--Added Enemies for player to dodge :+1:    
--Added Line Shaped Enemies for player to dodge :+1:        
-**Our Burn Count** = 7        
+-Added keyboard movement for the player :+1:   
+-Added enemies for the player to dodge :+1:   
+-Added collision detection :+1:   
+-Created the Nintendo theme :+1:   
+-Made a website to host the game :+1:           
+**Our Burn Count** = 5        
 
-### Extra-Hours/Overtime (Spare Time)    
--Added Music :+1:   
--Added Power-Ups :+1:   
--Added Dynamic Background :+1: 
+### Agile Scrum 2 (includes work accomplished during the March break):    
+We had our Daily Standup Meeting and Assigned tasks from Product Backlog:  
+           Zack: Add more features to the game, most importantly a score counter :8ball:     
+           Surya: Make more themes and start creating pictures for the website      
+           Michael: Continue working on the website    
+-Added music :+1:   
+-Added coins :+1:   
+-Added score counter :+1:  
+-Added South Park theme :+1:  
+-Added an end game screen :+1:  
+-Added line shaped enemies :+1:  
     
-**Our Burn Count** = 10
+**Our Burn Count** = 11
 
-### Agile Scrum 2:  
+### Agile Scrum 3:  
 We had our Daily Standup Meeting and Assigned tasks from Product Backlog:     
-           Zack: Start working on the game, and all of the associated stories   
-           Surya: Creating Ideas for things to add to game, creating Wiki :8ball:     
-           Michael: Updating Website Layout, Adding links to different versions of the gaming    
--Added Menu Screen :+1:      
--Added Endgame Screen :+1:     
--Added Theme Selector for website :+1:     
+           Zack: Keep adding more features to the game, prioritize power ups   
+           Surya: Finish creating the images for the themes and the website    
+           Michael: Updating the website Layout, adding links to different versions of the game, bootstrap :8ball:        
+-Added menu screen :+1:      
+-Added other power ups :+1:     
+-Linked bootstrap to the website :+1:  
+-Added baseball theme :+1:   
+-Added Star Wars theme :+1:  
+-Created images for the website :+1:    
   
-**Our Burn Count** = 13     
-   
-### Agile Scrum 3:    
-Absent: Surya Pandiaraju    
-         Zack: Fixed nasty glitch pertaining to purple power-up boost    
-         Michael: Added all 4 themes to the website :8ball:    
--Added Coins :+1:      
--Add music :+1:  
--Fixed various bugs with the game and website :+1: 
-**Our Burn Count** = 16              
+**Our Burn Count** = 17     
+
+### Agile Scrum 4:    
+We did not have our usual Daily Standup Meeting since there were only two of us  
+           Surya: Absent  
+           Zack: Finish the game and graphics related tasks    
+           Michael: Finish the website related tasks    
+-Added outlines around circles :+1:      
+-Added gridlines :+1:  
+-Added shadows :+1:  
+-Added a theme selector to the website :+1:   
+We also used this time to fix bugs so that we could have a potentially shippable increment at the end of the sprint
+
+**Our Burn Count** = 21              
